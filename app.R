@@ -511,6 +511,7 @@ server <- function(input,output,session){
         weight = 3,
         opacity = 0.8,
         label = ~lapply(paste0("<b>COMID:</b> ", comid,
+                               "</br><b>GNIS ID:</b> ",gnis_id,
                                "</br><b>Stream Name:</b> ",gnis_name), htmltools::HTML)
       )
     
