@@ -2,3 +2,8 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# Large data distributed as a GitHub release asset (see README)
+data-raw/*.gpkg
+data-raw/siegel_parquet/
+*.tar
